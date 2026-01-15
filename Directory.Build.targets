@@ -1,0 +1,8 @@
+<Project>
+	<PropertyGroup Condition="$(TargetFramework.EndsWith('-android'))">
+		<RuntimeIdentifiers>android-arm</RuntimeIdentifiers>
+		<AndroidSdkDirectory>bin/android-sdk</AndroidSdkDirectory>
+		<JavaSdkDirectory>bin/jdk</JavaSdkDirectory>
+		<AcceptAndroidSdkLicenses>True</AcceptAndroidSdkLicenses>
+	</PropertyGroup>
+</Project>
